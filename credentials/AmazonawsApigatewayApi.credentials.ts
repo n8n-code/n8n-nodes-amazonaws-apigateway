@@ -8,7 +8,7 @@ import type {
 export class AmazonawsApigatewayApi implements ICredentialType {
 	name = 'N8nDevAmazonawsApigatewayApi';
 
-	displayName = 'amazonaws-apigateway API';
+	displayName = 'Amazonaws Apigateway API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsApigateway/amazonaws-apigateway.png', dark: 'file:../nodes/AmazonawsApigateway/amazonaws-apigateway.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsApigatewayApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://apigateway.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-apigateway API server',
+			description: 'The base URL of your Amazonaws Apigateway API server',
 		},
 		{
 			displayName: 'API Key',

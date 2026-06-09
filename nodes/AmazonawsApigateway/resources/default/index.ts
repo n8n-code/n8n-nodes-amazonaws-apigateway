@@ -15,9 +15,9 @@ export const defaultDescription: INodeProperties[] = [
 			},
 			"options": [
 				{
-					"name": "Create Api Key",
-					"value": "Create Api Key",
-					"action": "Create Api Key",
+					"name": "Create API Key",
+					"value": "Create API Key",
+					"action": "Create API Key",
 					"description": "Create an ApiKey resource. ",
 					"routing": {
 						"request": {
@@ -27,9 +27,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Api Keys",
-					"value": "Get Api Keys",
-					"action": "Get Api Keys",
+					"name": "Get API Keys",
+					"value": "Get API Keys",
+					"action": "Get API Keys",
 					"description": "Gets information about the current ApiKeys resource.",
 					"routing": {
 						"request": {
@@ -255,9 +255,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Create Rest Api",
-					"value": "Create Rest Api",
-					"action": "Create Rest Api",
+					"name": "Create Rest API",
+					"value": "Create Rest API",
+					"action": "Create Rest API",
 					"description": "Creates a new RestApi resource.",
 					"routing": {
 						"request": {
@@ -375,9 +375,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Delete Api Key",
-					"value": "Delete Api Key",
-					"action": "Delete Api Key",
+					"name": "Delete API Key",
+					"value": "Delete API Key",
+					"action": "Delete API Key",
 					"description": "Deletes the ApiKey resource.",
 					"routing": {
 						"request": {
@@ -387,9 +387,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Api Key",
-					"value": "Get Api Key",
-					"action": "Get Api Key",
+					"name": "Get API Key",
+					"value": "Get API Key",
+					"action": "Get API Key",
 					"description": "Gets information about the current ApiKey resource.",
 					"routing": {
 						"request": {
@@ -399,9 +399,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Update Api Key",
-					"value": "Update Api Key",
-					"action": "Update Api Key",
+					"name": "Update API Key",
+					"value": "Update API Key",
+					"action": "Update API Key",
 					"description": "Changes information about an ApiKey resource.",
 					"routing": {
 						"request": {
@@ -1035,9 +1035,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Delete Rest Api",
-					"value": "Delete Rest Api",
-					"action": "Delete Rest Api",
+					"name": "Delete Rest API",
+					"value": "Delete Rest API",
+					"action": "Delete Rest API",
 					"description": "Deletes the specified API.",
 					"routing": {
 						"request": {
@@ -1047,9 +1047,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Rest Api",
-					"value": "Get Rest Api",
-					"action": "Get Rest Api",
+					"name": "Get Rest API",
+					"value": "Get Rest API",
+					"action": "Get Rest API",
 					"description": "Lists the RestApi resource in the collection.",
 					"routing": {
 						"request": {
@@ -1059,9 +1059,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Put Rest Api",
-					"value": "Put Rest Api",
-					"action": "Put Rest Api",
+					"name": "Put Rest API",
+					"value": "Put Rest API",
+					"action": "Put Rest API",
 					"description": "A feature of the API Gateway control service for updating an existing API with an input of external API definitions. The update can take the form of merging the supplied definition into the existing API or overwriting the existing API.",
 					"routing": {
 						"request": {
@@ -1071,9 +1071,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Update Rest Api",
-					"value": "Update Rest Api",
-					"action": "Update Rest Api",
+					"name": "Update Rest API",
+					"value": "Update Rest API",
+					"action": "Update Rest API",
 					"description": "Changes information about the specified API.",
 					"routing": {
 						"request": {
@@ -1335,9 +1335,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Sdk",
-					"value": "Get Sdk",
-					"action": "Get Sdk",
+					"name": "Get SDK",
+					"value": "Get SDK",
+					"action": "Get SDK",
 					"description": "Generates a client SDK for a RestApi and Stage.",
 					"routing": {
 						"request": {
@@ -1347,9 +1347,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Sdk Type",
-					"value": "Get Sdk Type",
-					"action": "Get Sdk Type",
+					"name": "Get SDK Type",
+					"value": "Get SDK Type",
+					"action": "Get SDK Type",
 					"description": "Gets an SDK type.",
 					"routing": {
 						"request": {
@@ -1359,9 +1359,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Get Sdk Types",
-					"value": "Get Sdk Types",
-					"action": "Get Sdk Types",
+					"name": "Get SDK Types",
+					"value": "Get SDK Types",
+					"action": "Get SDK Types",
 					"description": "Gets SDK types",
 					"routing": {
 						"request": {
@@ -1407,9 +1407,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Import Api Keys",
-					"value": "Import Api Keys",
-					"action": "Import Api Keys",
+					"name": "Import API Keys",
+					"value": "Import API Keys",
+					"action": "Import API Keys",
 					"description": "Import API keys from an external source, such as a CSV-formatted file.",
 					"routing": {
 						"request": {
@@ -1419,9 +1419,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "Import Rest Api",
-					"value": "Import Rest Api",
-					"action": "Import Rest Api",
+					"name": "Import Rest API",
+					"value": "Import Rest API",
+					"action": "Import Rest API",
 					"description": "A feature of the API Gateway control service for creating a new API from an external API definition file.",
 					"routing": {
 						"request": {
@@ -1471,7 +1471,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Api Key"
+						"Create API Key"
 					]
 				}
 			}
@@ -1496,7 +1496,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Api Key"
+						"Create API Key"
 					]
 				}
 			}
@@ -1521,7 +1521,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Api Key"
+						"Create API Key"
 					]
 				}
 			}
@@ -1546,13 +1546,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Api Key"
+						"Create API Key"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Generate Distinct Id",
+			"displayName": "Generate Distinct ID",
 			"name": "generateDistinctId",
 			"type": "boolean",
 			"default": true,
@@ -1571,7 +1571,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Api Key"
+						"Create API Key"
 					]
 				}
 			}
@@ -1596,7 +1596,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Api Key"
+						"Create API Key"
 					]
 				}
 			}
@@ -1621,13 +1621,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Api Key"
+						"Create API Key"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Customer Id",
+			"displayName": "Customer ID",
 			"name": "customerId",
 			"type": "string",
 			"default": "",
@@ -1646,7 +1646,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Api Key"
+						"Create API Key"
 					]
 				}
 			}
@@ -1671,7 +1671,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Api Key"
+						"Create API Key"
 					]
 				}
 			}
@@ -1696,7 +1696,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Api Key"
+						"Create API Key"
 					]
 				}
 			}
@@ -1715,7 +1715,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Api Keys"
+						"Get API Keys"
 					]
 				}
 			}
@@ -1740,7 +1740,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Api Keys"
+						"Get API Keys"
 					]
 				}
 			}
@@ -1765,7 +1765,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Api Keys"
+						"Get API Keys"
 					]
 				}
 			}
@@ -1790,13 +1790,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Api Keys"
+						"Get API Keys"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Customer Id",
+			"displayName": "Customer ID",
 			"name": "customerId",
 			"description": "The identifier of a customer in AWS Marketplace or an external system, such as a developer portal.",
 			"default": "",
@@ -1815,7 +1815,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Api Keys"
+						"Get API Keys"
 					]
 				}
 			}
@@ -1840,7 +1840,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Api Keys"
+						"Get API Keys"
 					]
 				}
 			}
@@ -1865,7 +1865,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Api Keys"
+						"Get API Keys"
 					]
 				}
 			}
@@ -1890,7 +1890,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -2193,7 +2193,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -2349,7 +2349,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Rest Api Id",
+			"displayName": "Rest API ID",
 			"name": "restApiId",
 			"type": "string",
 			"default": "",
@@ -2555,7 +2555,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -2851,7 +2851,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -2963,7 +2963,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -3077,7 +3077,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -3349,7 +3349,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -3497,7 +3497,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -3635,7 +3635,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -4033,7 +4033,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Mutual Tls Authentication",
+			"displayName": "Mutual TLS Authentication",
 			"name": "mutualTlsAuthentication",
 			"type": "json",
 			"default": "{\n  \"truststoreVersion\": {}\n}",
@@ -4221,7 +4221,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The RestApi identifier under which the Model will be created.",
@@ -4385,7 +4385,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -4497,7 +4497,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -4634,7 +4634,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -4746,7 +4746,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -4764,7 +4764,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Parent Id",
+			"displayName": "Parent ID",
 			"name": "parent_id",
 			"required": true,
 			"description": "The parent resource's identifier.",
@@ -4846,7 +4846,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Rest Api"
+						"Create Rest API"
 					]
 				}
 			}
@@ -4872,7 +4872,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Rest Api"
+						"Create Rest API"
 					]
 				}
 			}
@@ -4897,7 +4897,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Rest Api"
+						"Create Rest API"
 					]
 				}
 			}
@@ -4922,7 +4922,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Rest Api"
+						"Create Rest API"
 					]
 				}
 			}
@@ -4947,7 +4947,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Rest Api"
+						"Create Rest API"
 					]
 				}
 			}
@@ -4972,7 +4972,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Rest Api"
+						"Create Rest API"
 					]
 				}
 			}
@@ -4997,13 +4997,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Rest Api"
+						"Create Rest API"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Api Key Source",
+			"displayName": "API Key Source",
 			"name": "apiKeySource",
 			"type": "options",
 			"default": "HEADER",
@@ -5032,7 +5032,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Rest Api"
+						"Create Rest API"
 					]
 				}
 			}
@@ -5057,7 +5057,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Rest Api"
+						"Create Rest API"
 					]
 				}
 			}
@@ -5082,7 +5082,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Rest Api"
+						"Create Rest API"
 					]
 				}
 			}
@@ -5107,13 +5107,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Rest Api"
+						"Create Rest API"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Disable Execute Api Endpoint",
+			"displayName": "Disable Execute API Endpoint",
 			"name": "disableExecuteApiEndpoint",
 			"type": "boolean",
 			"default": true,
@@ -5132,7 +5132,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Rest Api"
+						"Create Rest API"
 					]
 				}
 			}
@@ -5157,7 +5157,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Create Rest Api"
+						"Create Rest API"
 					]
 				}
 			}
@@ -5276,7 +5276,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -5321,7 +5321,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Deployment Id",
+			"displayName": "Deployment ID",
 			"name": "deploymentId",
 			"type": "string",
 			"default": "",
@@ -5624,7 +5624,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -5642,7 +5642,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Deployment Id",
+			"displayName": "Deployment ID",
 			"name": "deploymentId",
 			"description": "The stages' deployment identifiers.",
 			"default": "",
@@ -5762,7 +5762,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Stages",
+			"displayName": "API Stages",
 			"name": "apiStages",
 			"type": "json",
 			"default": "[\n  {\n    \"stage\": {},\n    \"throttle\": {}\n  }\n]",
@@ -5931,7 +5931,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Key Id",
+			"displayName": "Key ID",
 			"name": "keyId",
 			"description": "The identifier of the API key associated with the usage plans.",
 			"default": "",
@@ -6025,7 +6025,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Usageplan Id",
+			"displayName": "Usageplan ID",
 			"name": "usageplanId",
 			"required": true,
 			"description": "The Id of the UsagePlan resource representing the usage plan containing the to-be-created UsagePlanKey resource representing a plan customer.",
@@ -6044,7 +6044,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Key Id",
+			"displayName": "Key ID",
 			"name": "keyId",
 			"type": "string",
 			"default": "",
@@ -6139,7 +6139,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Usageplan Id",
+			"displayName": "Usageplan ID",
 			"name": "usageplanId",
 			"required": true,
 			"description": "The Id of the UsagePlan resource representing the usage plan containing the to-be-retrieved UsagePlanKey resource representing a plan customer.",
@@ -6510,13 +6510,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Delete Api Key"
+						"Delete API Key"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "api_Key",
 			"required": true,
 			"description": "The identifier of the ApiKey resource to be deleted.",
@@ -6528,7 +6528,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Delete Api Key"
+						"Delete API Key"
 					]
 				}
 			}
@@ -6553,7 +6553,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Delete Api Key"
+						"Delete API Key"
 					]
 				}
 			}
@@ -6572,13 +6572,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Api Key"
+						"Get API Key"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "api_Key",
 			"required": true,
 			"description": "The identifier of the ApiKey resource.",
@@ -6590,7 +6590,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Api Key"
+						"Get API Key"
 					]
 				}
 			}
@@ -6615,7 +6615,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Api Key"
+						"Get API Key"
 					]
 				}
 			}
@@ -6640,7 +6640,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Api Key"
+						"Get API Key"
 					]
 				}
 			}
@@ -6659,13 +6659,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Update Api Key"
+						"Update API Key"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "api_Key",
 			"required": true,
 			"description": "The identifier of the ApiKey resource to be updated.",
@@ -6677,7 +6677,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Update Api Key"
+						"Update API Key"
 					]
 				}
 			}
@@ -6702,7 +6702,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Update Api Key"
+						"Update API Key"
 					]
 				}
 			}
@@ -6727,7 +6727,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Update Api Key"
+						"Update API Key"
 					]
 				}
 			}
@@ -6752,7 +6752,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -6770,7 +6770,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Authorizer Id",
+			"displayName": "Authorizer ID",
 			"name": "authorizer_id",
 			"required": true,
 			"description": "The identifier of the Authorizer resource.",
@@ -6832,7 +6832,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -6850,7 +6850,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Authorizer Id",
+			"displayName": "Authorizer ID",
 			"name": "authorizer_id",
 			"required": true,
 			"description": "The identifier of the Authorizer resource.",
@@ -6912,7 +6912,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -6930,7 +6930,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Authorizer Id",
+			"displayName": "Authorizer ID",
 			"name": "authorizer_id",
 			"required": true,
 			"description": "Specifies a test invoke authorizer request's Authorizer ID.",
@@ -7142,7 +7142,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -7160,7 +7160,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Authorizer Id",
+			"displayName": "Authorizer ID",
 			"name": "authorizer_id",
 			"required": true,
 			"description": "The identifier of the Authorizer resource.",
@@ -7512,7 +7512,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Clientcertificate Id",
+			"displayName": "Clientcertificate ID",
 			"name": "clientcertificate_id",
 			"required": true,
 			"description": "The identifier of the ClientCertificate resource to be deleted.",
@@ -7574,7 +7574,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Clientcertificate Id",
+			"displayName": "Clientcertificate ID",
 			"name": "clientcertificate_id",
 			"required": true,
 			"description": "The identifier of the ClientCertificate resource to be described.",
@@ -7636,7 +7636,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Clientcertificate Id",
+			"displayName": "Clientcertificate ID",
 			"name": "clientcertificate_id",
 			"required": true,
 			"description": "The identifier of the ClientCertificate resource to be updated.",
@@ -7723,7 +7723,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -7741,7 +7741,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Deployment Id",
+			"displayName": "Deployment ID",
 			"name": "deployment_id",
 			"required": true,
 			"description": "The identifier of the Deployment resource to delete.",
@@ -7803,7 +7803,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -7821,7 +7821,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Deployment Id",
+			"displayName": "Deployment ID",
 			"name": "deployment_id",
 			"required": true,
 			"description": "The identifier of the Deployment resource to get information about.",
@@ -7908,7 +7908,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -7926,7 +7926,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Deployment Id",
+			"displayName": "Deployment ID",
 			"name": "deployment_id",
 			"required": true,
 			"description": "The replacement identifier for the Deployment resource to change information about.",
@@ -8013,7 +8013,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -8031,7 +8031,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Part Id",
+			"displayName": "Part ID",
 			"name": "part_id",
 			"required": true,
 			"description": "The identifier of the to-be-deleted documentation part.",
@@ -8093,7 +8093,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -8111,7 +8111,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Part Id",
+			"displayName": "Part ID",
 			"name": "part_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -8173,7 +8173,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -8191,7 +8191,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Part Id",
+			"displayName": "Part ID",
 			"name": "part_id",
 			"required": true,
 			"description": "The identifier of the to-be-updated documentation part.",
@@ -8278,7 +8278,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -8358,7 +8358,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -8438,7 +8438,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi..",
@@ -8754,7 +8754,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -8920,7 +8920,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -9086,7 +9086,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -9327,7 +9327,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -9518,7 +9518,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -9536,7 +9536,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "Specifies a delete integration request's resource identifier.",
@@ -9554,7 +9554,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "Specifies a delete integration request's HTTP method.",
@@ -9616,7 +9616,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -9634,7 +9634,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "Specifies a get integration request's resource identifier",
@@ -9652,7 +9652,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "Specifies a get integration request's HTTP method.",
@@ -9714,7 +9714,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -9732,7 +9732,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "Specifies a put integration request's resource ID.",
@@ -9750,7 +9750,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "Specifies the HTTP method for the integration.",
@@ -9816,7 +9816,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "httpMethod",
 			"type": "string",
 			"default": "",
@@ -9901,7 +9901,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Connection Id",
+			"displayName": "Connection ID",
 			"name": "connectionId",
 			"type": "string",
 			"default": "",
@@ -10136,7 +10136,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Tls Config",
+			"displayName": "TLS Config",
 			"name": "tlsConfig",
 			"type": "json",
 			"default": "{}",
@@ -10205,7 +10205,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -10223,7 +10223,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "Represents an update integration request's resource identifier.",
@@ -10241,7 +10241,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "Represents an update integration request's HTTP method.",
@@ -10328,7 +10328,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -10346,7 +10346,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "Specifies a delete integration response request's resource identifier.",
@@ -10364,7 +10364,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "Specifies a delete integration response request's HTTP method.",
@@ -10444,7 +10444,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -10462,7 +10462,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "Specifies a get integration response request's resource identifier.",
@@ -10480,7 +10480,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "Specifies a get integration response request's HTTP method.",
@@ -10560,7 +10560,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -10578,7 +10578,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "Specifies a put integration response request's resource identifier.",
@@ -10596,7 +10596,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "Specifies a put integration response request's HTTP method.",
@@ -10786,7 +10786,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -10804,7 +10804,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "Specifies an update integration response request's resource identifier.",
@@ -10822,7 +10822,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "Specifies an update integration response request's HTTP method.",
@@ -10927,7 +10927,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -10945,7 +10945,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "The Resource identifier for the Method resource.",
@@ -10963,7 +10963,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "The HTTP verb of the Method resource.",
@@ -11025,7 +11025,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -11043,7 +11043,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "The Resource identifier for the Method resource.",
@@ -11061,7 +11061,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "Specifies the method request's HTTP method type.",
@@ -11123,7 +11123,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -11141,7 +11141,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "The Resource identifier for the new Method resource.",
@@ -11159,7 +11159,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "Specifies the method request's HTTP method type.",
@@ -11203,7 +11203,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Authorizer Id",
+			"displayName": "Authorizer ID",
 			"name": "authorizerId",
 			"type": "string",
 			"default": "",
@@ -11228,7 +11228,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key Required",
+			"displayName": "API Key Required",
 			"name": "apiKeyRequired",
 			"type": "boolean",
 			"default": true,
@@ -11328,7 +11328,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Request Validator Id",
+			"displayName": "Request Validator ID",
 			"name": "requestValidatorId",
 			"type": "string",
 			"default": "",
@@ -11422,7 +11422,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -11440,7 +11440,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "Specifies a test invoke method request's resource ID.",
@@ -11458,7 +11458,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "Specifies a test invoke method request's HTTP method.",
@@ -11576,7 +11576,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Client Certificate Id",
+			"displayName": "Client Certificate ID",
 			"name": "clientCertificateId",
 			"type": "string",
 			"default": "",
@@ -11670,7 +11670,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -11688,7 +11688,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "The Resource identifier for the Method resource.",
@@ -11706,7 +11706,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "The HTTP verb of the Method resource.",
@@ -11793,7 +11793,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -11811,7 +11811,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "The Resource identifier for the MethodResponse resource.",
@@ -11829,7 +11829,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "The HTTP verb of the Method resource.",
@@ -11909,7 +11909,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -11927,7 +11927,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "The Resource identifier for the MethodResponse resource.",
@@ -11945,7 +11945,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "The HTTP verb of the Method resource.",
@@ -12025,7 +12025,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -12043,7 +12043,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "The Resource identifier for the Method resource.",
@@ -12061,7 +12061,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "The HTTP verb of the Method resource.",
@@ -12191,7 +12191,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -12209,7 +12209,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "The Resource identifier for the MethodResponse resource.",
@@ -12227,7 +12227,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Http Method",
+			"displayName": "HTTP Method",
 			"name": "http_method",
 			"required": true,
 			"description": "The HTTP verb of the Method resource.",
@@ -12332,7 +12332,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -12412,7 +12412,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The RestApi identifier under which the Model exists.",
@@ -12517,7 +12517,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -12622,7 +12622,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -12640,7 +12640,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Requestvalidator Id",
+			"displayName": "Requestvalidator ID",
 			"name": "requestvalidator_id",
 			"required": true,
 			"description": "The identifier of the RequestValidator to be deleted.",
@@ -12702,7 +12702,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -12720,7 +12720,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Requestvalidator Id",
+			"displayName": "Requestvalidator ID",
 			"name": "requestvalidator_id",
 			"required": true,
 			"description": "The identifier of the RequestValidator to be retrieved.",
@@ -12782,7 +12782,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -12800,7 +12800,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Requestvalidator Id",
+			"displayName": "Requestvalidator ID",
 			"name": "requestvalidator_id",
 			"required": true,
 			"description": "The identifier of RequestValidator to be updated.",
@@ -12887,7 +12887,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -12905,7 +12905,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "The identifier of the Resource resource.",
@@ -12967,7 +12967,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -12985,7 +12985,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "The identifier for the Resource resource.",
@@ -13072,7 +13072,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -13090,7 +13090,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "resource_id",
 			"required": true,
 			"description": "The identifier of the Resource resource.",
@@ -13171,13 +13171,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Delete Rest Api"
+						"Delete Rest API"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -13189,7 +13189,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Delete Rest Api"
+						"Delete Rest API"
 					]
 				}
 			}
@@ -13214,7 +13214,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Delete Rest Api"
+						"Delete Rest API"
 					]
 				}
 			}
@@ -13233,13 +13233,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Rest Api"
+						"Get Rest API"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -13251,7 +13251,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Rest Api"
+						"Get Rest API"
 					]
 				}
 			}
@@ -13276,7 +13276,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Rest Api"
+						"Get Rest API"
 					]
 				}
 			}
@@ -13295,13 +13295,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Put Rest Api"
+						"Put Rest API"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -13313,7 +13313,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Put Rest Api"
+						"Put Rest API"
 					]
 				}
 			}
@@ -13348,7 +13348,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Put Rest Api"
+						"Put Rest API"
 					]
 				}
 			}
@@ -13373,7 +13373,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Put Rest Api"
+						"Put Rest API"
 					]
 				}
 			}
@@ -13398,7 +13398,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Put Rest Api"
+						"Put Rest API"
 					]
 				}
 			}
@@ -13424,7 +13424,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Put Rest Api"
+						"Put Rest API"
 					]
 				}
 			}
@@ -13449,7 +13449,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Put Rest Api"
+						"Put Rest API"
 					]
 				}
 			}
@@ -13468,13 +13468,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Update Rest Api"
+						"Update Rest API"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -13486,7 +13486,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Update Rest Api"
+						"Update Rest API"
 					]
 				}
 			}
@@ -13511,7 +13511,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Update Rest Api"
+						"Update Rest API"
 					]
 				}
 			}
@@ -13536,7 +13536,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Update Rest Api"
+						"Update Rest API"
 					]
 				}
 			}
@@ -13561,7 +13561,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -13641,7 +13641,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -13721,7 +13721,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -13826,7 +13826,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Usageplan Id",
+			"displayName": "Usageplan ID",
 			"name": "usageplanId",
 			"required": true,
 			"description": "The Id of the to-be-deleted usage plan.",
@@ -13888,7 +13888,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Usageplan Id",
+			"displayName": "Usageplan ID",
 			"name": "usageplanId",
 			"required": true,
 			"description": "The identifier of the UsagePlan resource to be retrieved.",
@@ -13950,7 +13950,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Usageplan Id",
+			"displayName": "Usageplan ID",
 			"name": "usageplanId",
 			"required": true,
 			"description": "The Id of the to-be-updated usage plan.",
@@ -14037,7 +14037,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Usageplan Id",
+			"displayName": "Usageplan ID",
 			"name": "usageplanId",
 			"required": true,
 			"description": "The Id of the UsagePlan resource representing the usage plan containing the to-be-deleted UsagePlanKey resource representing a plan customer.",
@@ -14055,7 +14055,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Key Id",
+			"displayName": "Key ID",
 			"name": "keyId",
 			"required": true,
 			"description": "The Id of the UsagePlanKey resource to be deleted.",
@@ -14117,7 +14117,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Usageplan Id",
+			"displayName": "Usageplan ID",
 			"name": "usageplanId",
 			"required": true,
 			"description": "The Id of the UsagePlan resource representing the usage plan containing the to-be-retrieved UsagePlanKey resource representing a plan customer.",
@@ -14135,7 +14135,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Key Id",
+			"displayName": "Key ID",
 			"name": "keyId",
 			"required": true,
 			"description": "The key Id of the to-be-retrieved UsagePlanKey resource representing a plan customer.",
@@ -14197,7 +14197,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Vpclink Id",
+			"displayName": "Vpclink ID",
 			"name": "vpclink_id",
 			"required": true,
 			"description": "The identifier of the VpcLink. It is used in an Integration to reference this VpcLink.",
@@ -14259,7 +14259,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Vpclink Id",
+			"displayName": "Vpclink ID",
 			"name": "vpclink_id",
 			"required": true,
 			"description": "The identifier of the VpcLink. It is used in an Integration to reference this VpcLink.",
@@ -14321,7 +14321,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Vpclink Id",
+			"displayName": "Vpclink ID",
 			"name": "vpclink_id",
 			"required": true,
 			"description": "The identifier of the VpcLink. It is used in an Integration to reference this VpcLink.",
@@ -14408,7 +14408,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -14488,7 +14488,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -14869,7 +14869,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -15016,7 +15016,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -15128,7 +15128,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -15208,7 +15208,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -15339,13 +15339,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Sdk"
+						"Get SDK"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Restapi Id",
+			"displayName": "Restapi ID",
 			"name": "restapi_id",
 			"required": true,
 			"description": "The string identifier of the associated RestApi.",
@@ -15357,7 +15357,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Sdk"
+						"Get SDK"
 					]
 				}
 			}
@@ -15375,13 +15375,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Sdk"
+						"Get SDK"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Sdk Type",
+			"displayName": "SDK Type",
 			"name": "sdk_type",
 			"required": true,
 			"description": "The language for the generated SDK. Currently <code>java</code>, <code>javascript</code>, <code>android</code>, <code>objectivec</code> (for iOS), <code>swift</code> (for iOS), and <code>ruby</code> are supported.",
@@ -15393,7 +15393,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Sdk"
+						"Get SDK"
 					]
 				}
 			}
@@ -15418,7 +15418,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Sdk"
+						"Get SDK"
 					]
 				}
 			}
@@ -15443,7 +15443,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Sdk"
+						"Get SDK"
 					]
 				}
 			}
@@ -15462,13 +15462,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Sdk Type"
+						"Get SDK Type"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Sdktype Id",
+			"displayName": "Sdktype ID",
 			"name": "sdktype_id",
 			"required": true,
 			"description": "The identifier of the queried SdkType instance.",
@@ -15480,7 +15480,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Sdk Type"
+						"Get SDK Type"
 					]
 				}
 			}
@@ -15505,7 +15505,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Sdk Type"
+						"Get SDK Type"
 					]
 				}
 			}
@@ -15524,7 +15524,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Sdk Types"
+						"Get SDK Types"
 					]
 				}
 			}
@@ -15549,7 +15549,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Sdk Types"
+						"Get SDK Types"
 					]
 				}
 			}
@@ -15574,7 +15574,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Sdk Types"
+						"Get SDK Types"
 					]
 				}
 			}
@@ -15599,7 +15599,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Get Sdk Types"
+						"Get SDK Types"
 					]
 				}
 			}
@@ -15824,7 +15824,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Usageplan Id",
+			"displayName": "Usageplan ID",
 			"name": "usageplanId",
 			"required": true,
 			"description": "The Id of the usage plan associated with the usage data.",
@@ -15842,7 +15842,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Key Id",
+			"displayName": "Key ID",
 			"name": "keyId",
 			"description": "The Id of the API key associated with the resultant usage data.",
 			"default": "",
@@ -16007,7 +16007,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Import Api Keys"
+						"Import API Keys"
 					]
 				}
 			}
@@ -16021,7 +16021,7 @@ export const defaultDescription: INodeProperties[] = [
 			"type": "options",
 			"options": [
 				{
-					"name": "Csv",
+					"name": "CSV",
 					"value": "csv"
 				}
 			],
@@ -16039,7 +16039,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Import Api Keys"
+						"Import API Keys"
 					]
 				}
 			}
@@ -16064,7 +16064,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Import Api Keys"
+						"Import API Keys"
 					]
 				}
 			}
@@ -16095,7 +16095,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Import Api Keys"
+						"Import API Keys"
 					]
 				}
 			}
@@ -16121,7 +16121,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Import Api Keys"
+						"Import API Keys"
 					]
 				}
 			}
@@ -16146,7 +16146,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Import Api Keys"
+						"Import API Keys"
 					]
 				}
 			}
@@ -16165,7 +16165,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Import Rest Api"
+						"Import Rest API"
 					]
 				}
 			}
@@ -16190,7 +16190,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Import Rest Api"
+						"Import Rest API"
 					]
 				}
 			}
@@ -16215,7 +16215,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Import Rest Api"
+						"Import Rest API"
 					]
 				}
 			}
@@ -16246,7 +16246,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Import Rest Api"
+						"Import Rest API"
 					]
 				}
 			}
@@ -16272,7 +16272,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Import Rest Api"
+						"Import Rest API"
 					]
 				}
 			}
@@ -16297,7 +16297,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"Import Rest Api"
+						"Import Rest API"
 					]
 				}
 			}
@@ -16410,7 +16410,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Usageplan Id",
+			"displayName": "Usageplan ID",
 			"name": "usageplanId",
 			"required": true,
 			"description": "The Id of the usage plan associated with the usage data.",
@@ -16428,7 +16428,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Key Id",
+			"displayName": "Key ID",
 			"name": "keyId",
 			"required": true,
 			"description": "The identifier of the API key associated with the usage plan in which a temporary extension is granted to the remaining quota.",

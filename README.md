@@ -53,9 +53,131 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Post create api key, Get api keys, Post create authorizer, Get authorizers, Post create base path mapping, Get base path mappings, Post create deployment, Get deployments, Post create documentation part, Get documentation parts, Put import documentation parts, Post create documentation version, Get documentation versions, Post create domain name, Get domain names, Post create model, Get models, Post create request validator, Get request validators, Post create resource, Post create rest api, Get rest apis, Post create stage, Get stages, Post create usage plan, Get usage plans, Post create usage plan key, Get usage plan keys, Post create vpc link, Get vpc links, Delete api key, Get api key, Patch update api key, Delete authorizer, Get authorizer, Post test invoke authorizer, Patch update authorizer, Delete base path mapping, Get base path mapping, Patch update base path mapping, Delete client certificate, Get client certificate, Patch update client certificate, Delete deployment, Get deployment, Patch update deployment, Delete documentation part, Get documentation part, Patch update documentation part, Delete documentation version, Get documentation version, Patch update documentation version, Delete domain name, Get domain name, Patch update domain name, Delete gateway response, Get gateway response, Put gateway response, Patch update gateway response, Delete integration, Get integration, Put integration, Patch update integration, Delete integration response, Get integration response, Put integration response, Patch update integration response, Delete method, Get method, Put method, Post test invoke method, Patch update method, Delete method response, Get method response, Put method response, Patch update method response, Delete model, Get model, Patch update model, Delete request validator, Get request validator, Patch update request validator, Delete resource, Get resource, Patch update resource, Delete rest api, Get rest api, Put rest api, Patch update rest api, Delete stage, Get stage, Patch update stage, Delete usage plan, Get usage plan, Patch update usage plan, Delete usage plan key, Get usage plan key, Delete vpc link, Get vpc link, Patch update vpc link, Delete flush stage authorizers cache, Delete flush stage cache, Post generate client certificate, Get client certificates, Get account, Patch update account, Get export, Get gateway responses, Get model template, Get resources, Get sdk, Get sdk type, Get sdk types, Get tags, Put tag resource, Get usage, Post import api keys, Post import rest api, Delete untag resource, Patch update usage |
+<details>
+<summary><b>Default</b> (120 operations)</summary>
+
+- Post Create API Key
+- Get API Keys
+- Post Create Authorizer
+- Get Authorizers
+- Post Create Base Path Mapping
+- Get Base Path Mappings
+- Post Create Deployment
+- Get Deployments
+- Post Create Documentation Part
+- Get Documentation Parts
+- Put Import Documentation Parts
+- Post Create Documentation Version
+- Get Documentation Versions
+- Post Create Domain Name
+- Get Domain Names
+- Post Create Model
+- Get Models
+- Post Create Request Validator
+- Get Request Validators
+- Post Create Resource
+- Post Create REST API
+- Get REST Apis
+- Post Create Stage
+- Get Stages
+- Post Create Usage Plan
+- Get Usage Plans
+- Post Create Usage Plan Key
+- Get Usage Plan Keys
+- Post Create Vpc Link
+- Get Vpc Links
+- Delete API Key
+- Get API Key
+- Patch Update API Key
+- Delete Authorizer
+- Get Authorizer
+- Post Test Invoke Authorizer
+- Patch Update Authorizer
+- Delete Base Path Mapping
+- Get Base Path Mapping
+- Patch Update Base Path Mapping
+- Delete Client Certificate
+- Get Client Certificate
+- Patch Update Client Certificate
+- Delete Deployment
+- Get Deployment
+- Patch Update Deployment
+- Delete Documentation Part
+- Get Documentation Part
+- Patch Update Documentation Part
+- Delete Documentation Version
+- Get Documentation Version
+- Patch Update Documentation Version
+- Delete Domain Name
+- Get Domain Name
+- Patch Update Domain Name
+- Delete Gateway Response
+- Get Gateway Response
+- Put Gateway Response
+- Patch Update Gateway Response
+- Delete Integration
+- Get Integration
+- Put Integration
+- Patch Update Integration
+- Delete Integration Response
+- Get Integration Response
+- Put Integration Response
+- Patch Update Integration Response
+- Delete Method
+- Get Method
+- Put Method
+- Post Test Invoke Method
+- Patch Update Method
+- Delete Method Response
+- Get Method Response
+- Put Method Response
+- Patch Update Method Response
+- Delete Model
+- Get Model
+- Patch Update Model
+- Delete Request Validator
+- Get Request Validator
+- Patch Update Request Validator
+- Delete Resource
+- Get Resource
+- Patch Update Resource
+- Delete REST API
+- Get REST API
+- Put REST API
+- Patch Update REST API
+- Delete Stage
+- Get Stage
+- Patch Update Stage
+- Delete Usage Plan
+- Get Usage Plan
+- Patch Update Usage Plan
+- Delete Usage Plan Key
+- Get Usage Plan Key
+- Delete Vpc Link
+- Get Vpc Link
+- Patch Update Vpc Link
+- Delete Flush Stage Authorizers Cache
+- Delete Flush Stage Cache
+- Post Generate Client Certificate
+- Get Client Certificates
+- Get Account
+- Patch Update Account
+- Get Export
+- Get Gateway Responses
+- Get Model Template
+- Get Resources
+- Get SDK
+- Get SDK Type
+- Get SDK Types
+- Get Tags
+- Put Tag Resource
+- Get Usage
+- Post Import API Keys
+- Post Import REST API
+- Delete Untag Resource
+- Patch Update Usage
+
+</details>
 
 ---
 

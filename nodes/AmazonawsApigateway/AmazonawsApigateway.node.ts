@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class AmazonawsApigateway implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'amazonaws-apigateway',
+		displayName: 'Amazonaws Apigateway',
 		name: 'N8nDevAmazonawsApigateway',
 		icon: { light: 'file:./amazonaws-apigateway.png', dark: 'file:./amazonaws-apigateway.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'Amazon API Gateway Amazon API Gateway helps developers deliver robust, secure, and scalable mobile and web application back ends. API Gateway allows developers to securely c..',
-		defaults: { name: 'amazonaws-apigateway' },
+		description: 'Amazon API Gateway enables secure, scalable mobile and web application backends.',
+		defaults: { name: 'Amazonaws Apigateway' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
